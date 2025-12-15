@@ -1,0 +1,20 @@
+{
+  "name": "automated_attendance",
+  "version": "1.0.0",
+  "description": "A Flutter-based mobile application for automating classroom attendance using QR codes. This app allows instructors to generate QR codes and students to scan them for quick and secure attendance logging. Firebase is used for authentication, data storage, and cloud functions, enabling real-time attendance tracking and management.",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "firebase": "^12.6.0"
+  }
+}
